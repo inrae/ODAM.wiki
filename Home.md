@@ -1,4 +1,4 @@
-## ODAM: Open Data, Access to data Mining
+# ODAM: Open Data, Access to data Mining
 ## Give an open access to your data and make them ready to be mined
 
 
@@ -30,4 +30,11 @@ This approach has to be regarded as complementary with publication of the data o
 * A data can therefore be used for several applications and vice versa. The data management system becomes completely independent of its operation. 
 * The data is thus “decompartmentalized", a sine qua non condition for the Web of Data
 
-See [FAIR_and_DataLife_DJ_Oct2019.pdf](https://github.com/INRA/ODAM/files/4306784/FAIR_and_DataLife_DJ_Oct2019.pdf) for a presentation on the ODAM framework, its aims and what can we do with it for what purposes.
+### Documentation
+
+* [FAIR_and_DataLife_DJ_Oct2019.pdf](https://github.com/INRA/ODAM/files/4306784/FAIR_and_DataLife_DJ_Oct2019.pdf)
+     * A presentation on the ODAM framework, its aims and what can we do with it for what purposes.
+* [tutorial_on_metadata_files.pdf](https://github.com/INRA/ODAM/files/4307772/tutorial_on_metadata_files.pdf)
+     * Tutorial on how to build the metadata files - Explanation based on an example
+* [ODAM_install_VirtualBox.pdf](https://github.com/INRA/ODAM/files/4307774/ODAM_install_VirtualBox.pdf)
+     * ODAM Installation Guide - This document describes how to install a virtual machine embedding the ODAM framework software on Oracle VM VirtualBox
