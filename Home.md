@@ -14,5 +14,20 @@ Based on the following criteria:
 For this work, we made the choice to keep the good old way of scientist to use worksheets, thus using the same tool for both data files and metadata definition files. Moreover, our approach gives data access through web-services thus providing a good way to connect distributed data. 
 This approach has to be regarded as complementary with publication of the data online within an institutional data repository as described in re3data.org for instance (e.g. [INRAE Data Portal](https://data.inra.fr/)), associated or not with a scientific paper. Whereas institutional data repository focus on the experiment description with the corresponding descriptive metadata (e.g. [FRIM1 dataset](https://data.inra.fr/dataset.xhtml?persistentId=doi:10.15454/95JUTK)), our approach, by adjoining some minimal but relevant structural metadata,  gives access to the data themselves with the possibility to explore and mine them.
 
+**Objectives**
+* make research data locally or broadly accessible all along the project
+* allow any (data) scientists to be able to explore the dataset and then extract a subpart or the totality of the data according to their needs
+* allow data to be selected then, downloadable by web API
+* allow data and analysis to be visualized online
+
+**Guideline keywords**
+* simplicity, flexibility, efficiency 
+
+
+* ODAM  framework allows  experimental data tables to be widely accessible and fully reusable including through a scripting language such as R, and this with minimal effort on the part of the data provider. 
+* The approach consists in building a web-based data network, based on appropriate technologies (Web API), and using standard data formats (TSV, JSON). 
+* Web applications, each with a clearly defined objective, then operate this network. 
+* A data can therefore be used for several applications and vice versa. The data management system becomes completely independent of its operation. 
+* The data is thus “decompartmentalized", a sine qua non condition for the Web of Data
 
 See [FAIR_and_DataLife_DJ_Oct2019.pdf](https://github.com/INRA/ODAM/files/4306784/FAIR_and_DataLife_DJ_Oct2019.pdf) for a presentation on the ODAM framework, its aims and what can we do with it for what purposes.
