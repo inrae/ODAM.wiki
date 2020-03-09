@@ -17,15 +17,15 @@ This approach has to be regarded as complementary with publication of the data o
 ### Objectives
 * make research data locally or broadly accessible all along the project
 * allow any (data) scientists to be able to explore the dataset and then extract a subpart or the totality of the data according to their needs
-* allow data to be selected then, downloadable by web API
-* allow data and analysis to be visualized online
+* allow data to be selected then, downloadable by [web API](https://github.com/INRA/ODAM/wiki/webservices)
+* allow data and analysis to be [visualized online](https://github.com/INRA/ODAM/wiki/dataexplorer)
 
 **Guideline keywords**
 * simplicity, flexibility, efficiency 
 
 
-**ODAM  framework** allows  experimental data tables to be widely accessible and fully reusable including through a scripting language such as R, and this with minimal effort on the part of the data provider. 
-* The approach consists in building a web-based data network, based on appropriate technologies (Web API), and using standard data formats (TSV, JSON). 
+**ODAM  framework** allows  [experimental data tables](https://github.com/INRA/ODAM/wiki/datatype) to be widely accessible and fully reusable including through a scripting language such as R, and this with minimal effort on the part of the data provider. 
+* The approach consists in building a web-based data network, based on appropriate technologies ([web API](https://github.com/INRA/ODAM/wiki/webservices)), and using standard data formats (TSV, JSON). 
 * Web applications, each with a clearly defined objective, then operate this network. 
 * A data can therefore be used for several applications and vice versa. The data management system becomes completely independent of its operation. 
 * The data is thus “decompartmentalized", a sine qua non condition for the Web of Data
