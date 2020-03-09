@@ -45,3 +45,6 @@ The Data Explorer makes data easy to explore, visualize, and subsequently to bet
 
 ![figure5](https://user-images.githubusercontent.com/3490052/76215177-762dd200-620e-11ea-88dd-b8600c133cbd.png)
 _**Figure 5**: The Data Explorer_
+
+
+See [FAIR_and_DataLife_DJ_Oct2019.pdf](https://github.com/INRA/ODAM/files/4306784/FAIR_and_DataLife_DJ_Oct2019.pdf) for a presentation on the ODAM framework, its aims and what can we do with it for what purposes.
