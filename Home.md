@@ -3,7 +3,7 @@
 
 
 ### Purpose
-Here, we propose a simple way to make research data broadly accessible and fully available for reuse, including by a script language such as R. The main purpose is to make a dataset accessible online with minimal effort from the data provider, and to allow any scientists or bioinformaticians to be able to explore the dataset and then extract a subpart or the totality of the data according to their needs.
+Here, we propose a simple way to make research data broadly accessible and fully available for reuse, including by a script language such as R or Python. The main purpose is to make a dataset accessible online with minimal effort from the data provider, and to allow any scientists or bioinformaticians to be able to explore the dataset and then extract a subpart or the totality of the data according to their needs.
 
 Each time we plan to share data coming from a common experimental design, the classical challenges for fast using data by every partner are data storage and data access. We propose an approach for sharing project data all along its development phase, from the setup of the experimental schema up to the data acquisition from the various analyzes of samples, so that all data is readily available as soon as they are generated. 
 Based on the following criteria:
@@ -15,7 +15,7 @@ For this work, we made the choice to keep the good old way of scientist to use w
 This approach has to be regarded as complementary with publication of the data online within an institutional data repository as described in re3data.org for instance (e.g. [INRAE Data Portal](https://data.inra.fr/)), associated or not with a scientific paper. Whereas institutional data repository focus on the experiment description with the corresponding descriptive metadata (e.g. [FRIM1 dataset](https://data.inra.fr/dataset.xhtml?persistentId=doi:10.15454/95JUTK)), our approach, by adjoining some minimal but relevant structural metadata,  gives access to the data themselves with the possibility to explore and mine them.
 
 ### Data Type
-Whatever the kind of experiment, this assumes a design of experiment (DoE) involving individuals, samples or whatever things, as the main objects of study. This also assumes the observation of dependent variables resulting from effects of some controlled experimental factors. Moreover, the objects of study usually have an identifier for each of them, and the variables can be quantitative or qualitative. 
+Whatever the kind of experiment, this assumes a design of experiment (DoE) involving individuals, samples or whatever things, as the main objects of study. This also assumes the observation of dependent variables resulting from effects of some controlled experimental **factors**. Moreover, the objects of study usually have an **identifier** for each of them, and the variables can be **quantitative** or **qualitative**. 
 
 ![figure1](https://user-images.githubusercontent.com/3490052/76215164-6d3d0080-620e-11ea-8fb6-3777f8b5140a.png)
 _**Figure 1:** A link is established for each subset with the subset at its origin, so that links can be interpreted as 'obtained from', given that each column within each data subset must be associated with an experimental data type (called category), especially those corresponding to identifiers knowing that links are based on them._
