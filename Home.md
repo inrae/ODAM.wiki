@@ -17,12 +17,14 @@ This approach has to be regarded as complementary with publication of the data o
 ### Data Type
 Whatever the kind of experiment, this assumes a design of experiment (DoE) involving individuals, samples or whatever things, as the main objects of study. This also assumes the observation of dependent variables resulting from effects of some controlled experimental factors. Moreover, the objects of study usually have an identifier for each of them, and the variables can be quantitative or qualitative. 
 
+![figure1](https://user-images.githubusercontent.com/3490052/76215164-6d3d0080-620e-11ea-8fb6-3777f8b5140a.png)
 _**Figure 1:** A link is established for each subset with the subset at its origin, so that links can be interpreted as 'obtained from', given that each column within each data subset must be associated with an experimental data type (called category), especially those corresponding to identifiers knowing that links are based on them._
 
 
 An ODAM dataset is a bundle that contains a set of TSV files. The TSV files are simple tables containing the data of the dataset. Two specific TSV files, namely s_subsets.tsv and a_attributes.tsv, describe the metadata of the dataset, including informational metadata like descriptions of measures, as well as structural metadata like references between tables. The metadata lets non-expert users explore and visualize your data. 
 
 
+![figure2](https://user-images.githubusercontent.com/3490052/76215165-6f9f5a80-620e-11ea-9f2e-4ef0e236a38a.png)
 _**Figure 2**: s_subsets.tsv: a file allowing to associate with each subset of data a key concept corresponding to the main entity of the subset and the relations of the type "obtainedFrom" between these concepts_
 
 
@@ -33,6 +35,7 @@ _**Figure 3**: a_attributes.tsv: a metadata file allowing each attribute (concep
 ### Web-Services
 Based on REST services using a Resource Naming convention: an understandable resource naming leading to an easily leveraged Web service API (Identification/querying of resources) and easy to implement within R. Output formats: TSV, JSON and XML. Even if the WS outputs are not dedicated to human readers (the script languages as R are the typical clients), the XML outputs can be human readable in a web browser, made possible by using a XSL transformation mechanism which converts the XML outputs to HTML format.
 
+![figure4](https://user-images.githubusercontent.com/3490052/76215171-73cb7800-620e-11ea-8799-9c4118212543.png)
 _**Figure 4**: REST Services: hierarchical tree of resource naming (URL)_
 
 
@@ -40,4 +43,5 @@ _**Figure 4**: REST Services: hierarchical tree of resource naming (URL)_
 ### Data Explorer
 The Data Explorer makes data easy to explore, visualize, and subsequently to better understand the data as a whole. A range of univariate, bivariate and multivariate approaches have been implemented so that they are very easy to be interactively used.
 
+![figure5](https://user-images.githubusercontent.com/3490052/76215177-762dd200-620e-11ea-88dd-b8600c133cbd.png)
 _**Figure 5**: The Data Explorer_
