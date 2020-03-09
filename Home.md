@@ -24,7 +24,7 @@ This approach has to be regarded as complementary with publication of the data o
 * simplicity, flexibility, efficiency 
 
 
-* ODAM  framework allows  experimental data tables to be widely accessible and fully reusable including through a scripting language such as R, and this with minimal effort on the part of the data provider. 
+ODAM  framework allows  experimental data tables to be widely accessible and fully reusable including through a scripting language such as R, and this with minimal effort on the part of the data provider. 
 * The approach consists in building a web-based data network, based on appropriate technologies (Web API), and using standard data formats (TSV, JSON). 
 * Web applications, each with a clearly defined objective, then operate this network. 
 * A data can therefore be used for several applications and vice versa. The data management system becomes completely independent of its operation. 
