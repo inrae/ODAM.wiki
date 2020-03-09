@@ -10,6 +10,8 @@ _**Figure 1:** A link is established for each subset with the subset from which 
 
 Another good pratice is to promote non-proprietary formats such as CSV or TSV, which is a necessary and indispensable step towards "open linked data". So an ODAM dataset is a bundle that contains a set of TSV files. The TSV files are simple tables containing the data of the dataset. 
 
+**Minimal but relevant structural metadata**
+
 Two specific TSV files, namely s_subsets.tsv and a_attributes.tsv, describe the metadata of the dataset, including informational metadata like descriptions of measures, as well as structural metadata like references between tables. The metadata lets non-expert users explore and visualize your data. 
 
 
