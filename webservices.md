@@ -4,3 +4,7 @@ Based on REST services using a Resource Naming convention: an understandable res
 ![figure4](https://user-images.githubusercontent.com/3490052/76215171-73cb7800-620e-11ea-8799-9c4118212543.png)
 _**Figure 4**: REST Services: hierarchical tree of resource naming (URL)_
 
+An online tool based on Swagger dedicated to application developers allows to test the API to build queries.
+
+![figure6](https://user-images.githubusercontent.com/3490052/76223423-b051a080-621b-11ea-8d47-74a1fa861fb6.png)
+_**Figure 6**_
