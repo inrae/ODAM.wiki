@@ -26,7 +26,7 @@ An ODAM dataset is a bundle that contains a set of TSV files. The TSV files are 
 _**Figure 2**: s_subsets.tsv: a file allowing to associate with each subset of data a key concept corresponding to the main entity of the subset and the relations of the type "obtainedFrom" between these concepts_
 
 
-
+![figure3](https://user-images.githubusercontent.com/3490052/76214628-7083bc80-620d-11ea-9be8-a1c7c9a96626.png)
 _**Figure 3**: a_attributes.tsv: a metadata file allowing each attribute (concept/variable) to be annotated with some minimal but relevant metadata_
 
 
