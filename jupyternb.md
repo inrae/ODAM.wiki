@@ -5,5 +5,5 @@ In order to illustrate a reproducible research process, we provide examples of j
 * https://github.com/djacob65/binder_odam
 
 
-Here is a simple tutorial on how to install Jypyter notebook linked to your local R instance
-[R_Jupyter_Install.pdf](https://github.com/INRA/ODAM/files/4318705/R_Jupyter_Install.pdf)
+Here is a simple tutorial on how to Install Jupyter Notebook linked to your R version
+* [R_Jupyter_Install.pdf](https://github.com/INRA/ODAM/files/4318705/R_Jupyter_Install.pdf)
