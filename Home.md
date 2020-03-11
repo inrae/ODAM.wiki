@@ -37,4 +37,4 @@ This approach has to be regarded as complementary with publication of the data o
 * [tutorial_on_metadata_files.pdf](https://github.com/INRA/ODAM/files/4307772/tutorial_on_metadata_files.pdf)
      * Tutorial on how to build the metadata files - Explanation based on an example
 * [ODAM_install_VirtualBox.pdf](https://github.com/INRA/ODAM/files/4307774/ODAM_install_VirtualBox.pdf)
-     * ODAM Installation Guide - This document describes how to install a virtual machine embedding the ODAM framework software on Oracle VM VirtualBox
+     * ODAM Installation Guide - This document describes how to install [a virtual machine embedding the ODAM framework software on Oracle VM VirtualBox](https://data.inra.fr/dataset.xhtml?persistentId=doi:10.15454/C9LAEF)
