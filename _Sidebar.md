@@ -1,4 +1,5 @@
 * [Home](https://github.com/INRA/ODAM/wiki)
   * [Data Type](https://github.com/INRA/ODAM/wiki/datatype)
   * [Web Services](https://github.com/INRA/ODAM/wiki/webservices)
+  * [Jupyter Noteboks](https://github.com/INRA/ODAM/wiki/jupyternb)
   * [Data Explorer](https://github.com/INRA/ODAM/wiki/dataexplorer)
