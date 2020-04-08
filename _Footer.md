@@ -1,1 +1,1 @@
-ODAM Framework - (C) INRA 2020
+ODAM Framework - (C) INRAE 2020
