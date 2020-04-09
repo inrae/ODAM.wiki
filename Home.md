@@ -34,8 +34,7 @@ This approach has to be regarded as complementary with publication of the data o
 
 * [FAIR_and_DataLife_DJ_Oct2019.pdf](https://github.com/INRA/ODAM/files/4306784/FAIR_and_DataLife_DJ_Oct2019.pdf)
      * A presentation on the ODAM framework, its aims and what can we do with it for what purposes.
-* Daniel Jacob.Data Preparation Protocol for ODAM Compliance.*protocols.io*
-[doi:10.17504/protocols.io.betcjeiw](https://dx.doi.org/10.17504/protocols.io.betcjeiw)
+* Daniel Jacob.Data Preparation Protocol for ODAM Compliance. *protocols.io* [doi:10.17504/protocols.io.betcjeiw](https://dx.doi.org/10.17504/protocols.io.betcjeiw)
 * [tutorial_on_metadata_files.pdf](https://github.com/INRA/ODAM/files/4307772/tutorial_on_metadata_files.pdf)
      * Tutorial on how to build the metadata files - Explanation based on an example
 * [ODAM_install_VirtualBox.pdf](https://github.com/INRA/ODAM/files/4307774/ODAM_install_VirtualBox.pdf)
