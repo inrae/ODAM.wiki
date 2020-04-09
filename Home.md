@@ -34,6 +34,10 @@ This approach has to be regarded as complementary with publication of the data o
 
 * [FAIR_and_DataLife_DJ_Oct2019.pdf](https://github.com/INRA/ODAM/files/4306784/FAIR_and_DataLife_DJ_Oct2019.pdf)
      * A presentation on the ODAM framework, its aims and what can we do with it for what purposes.
+* [Make your data great now](https://fr.slideshare.net/danieljacob771282/make-your-data-great-now)
+     * A presentation on slideshare - Part 1: How to best manage your data to make the most of it for your research
+* [Make your data great again](https://fr.slideshare.net/danieljacob771282/make-your-data-great-again-ver-2)
+     * A presentation on slideshare - Part 2: How to ensure that open data works for research - Towards Linked Data
 * [doi:10.17504/protocols.io.betcjeiw](https://dx.doi.org/10.17504/protocols.io.betcjeiw) 
      * Data Preparation Protocol for ODAM Compliance. *protocols.io* 
 * [tutorial_on_metadata_files.pdf](https://github.com/INRA/ODAM/files/4307772/tutorial_on_metadata_files.pdf)
