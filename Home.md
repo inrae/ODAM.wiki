@@ -39,7 +39,7 @@ This approach has to be regarded as complementary with publication of the data o
 * [Make your data great again](https://fr.slideshare.net/danieljacob771282/make-your-data-great-again-ver-2)
      * A presentation on slideshare - Part 2: How to ensure that open data works for research - Towards Linked Data
 * [doi:10.17504/protocols.io.betcjeiw](https://dx.doi.org/10.17504/protocols.io.betcjeiw) 
-     * Data Preparation Protocol for ODAM Compliance. *protocols.io* 
+     * Data Preparation Protocol for ODAM Compliance. *protocols.io*
 * [tutorial_on_metadata_files.pdf](https://github.com/INRA/ODAM/files/4307772/tutorial_on_metadata_files.pdf)
      * Tutorial on how to build the metadata files - Explanation based on an example
 * [ODAM_install_VirtualBox.pdf](https://github.com/INRA/ODAM/files/4307774/ODAM_install_VirtualBox.pdf)
