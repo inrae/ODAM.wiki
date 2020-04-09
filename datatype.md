@@ -22,3 +22,5 @@ _**Figure 2**: s_subsets.tsv: a file allowing to associate with each subset of d
 ![figure3](https://user-images.githubusercontent.com/3490052/76214628-7083bc80-620d-11ea-9be8-a1c7c9a96626.png)
 _**Figure 3**: a_attributes.tsv: a metadata file allowing each attribute (concept/variable) to be annotated with some minimal but relevant metadata_
 
+
+* Daniel Jacob . Data Preparation Protocol for ODAM Compliance. protocols.io [doi:10.17504/protocols.io.betcjeiw](https://dx.doi.org/10.17504/protocols.io.betcjeiw)
