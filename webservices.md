@@ -25,4 +25,4 @@ _**Figure 7**: Retrieving data along with metadata within R_
 
 <br>
 <br>
-API Documention : https://app.swaggerhub.com/apis-docs/INRA-PMB/ODAM/1.0.1-oas3/
+*API Documention on SwaggerHub* : [INRA-PMB/ODAM/1.0.1-oas3](https://app.swaggerhub.com/apis-docs/INRA-PMB/ODAM/1.0.1-oas3/)
