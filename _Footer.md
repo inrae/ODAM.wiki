@@ -1,1 +1,1 @@
-ODAM Framework - (C) INRAE 2020
+ODAM sofware suite - (C) INRAE 2020
